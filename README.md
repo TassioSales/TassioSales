@@ -12,6 +12,8 @@
   <a href="mailto:tassiolucian.ljs@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="E-mail" /></a>
   <a href="https://drive.google.com/file/d/1JOJjjO7Ljk6V0f5MXuPBSX4qeMnIipHB/view?usp=sharing"><img src="https://img.shields.io/badge/Curr%C3%ADculo-0d1117?style=for-the-badge&logo=googledrive&logoColor=30e0ff" height="28" alt="Currículo" /></a>
   <a href="https://github.com/TassioSales/portfolio"><img src="https://img.shields.io/badge/Portf%C3%B3lio-30e0ff?style=for-the-badge&logo=githubpages&logoColor=0d1117" height="28" alt="Portfólio" /></a>
+  <a href="https://apify.com/interconnected_ability"><img src="https://img.shields.io/badge/Apify_Store-97D700?style=for-the-badge&logo=apify&logoColor=0d1117" height="28" alt="Apify Store" /></a>
+  <a href="https://tassiosalesdev.gumroad.com"><img src="https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=0d1117" height="28" alt="Gumroad" /></a>
   <a href="https://github.com/TassioSales"><img src="https://komarev.com/ghpvc/?username=TassioSales&style=for-the-badge&color=blue&label=visitas" height="28" alt="Contador de visitas do perfil" /></a>
 </p>
 
@@ -47,6 +49,25 @@ Na prática? **Eu ensino máquinas a fazer o trabalho chato.** Sou o cara que me
 💡 **Bora trocar uma ideia?** Curte automação, web scraping ou transformar dados em produtos de valor? Me chama!
 
 📫 **Contato:** [tassiolucian.ljs@gmail.com](mailto:tassiolucian.ljs@gmail.com) &nbsp;·&nbsp; 📄 **Currículo:** [visualizar](https://drive.google.com/file/d/1JOJjjO7Ljk6V0f5MXuPBSX4qeMnIipHB/view?usp=sharing) &nbsp;·&nbsp; 😄 **Pronomes:** Ele/Dele
+
+<br>
+
+## 🤖 APIs & Robôs na Apify Store (9 Públicos) + Kits Gumroad
+
+Publico extratores e APIs prontos para produção em Python na [**Apify Store (`interconnected_ability`)**](https://apify.com/interconnected_ability) e utilitários CLI no [**Gumroad (`tassiosalesdev`)**](https://tassiosalesdev.gumroad.com):
+
+| Produto / Actor | O que entrega | Link Direto |
+| :--- | :--- | :--- |
+| **Brazil PNCP Public Tenders** | Licitações e editais do Portal Nacional de Contratações Públicas | [Apify Store](https://apify.com/interconnected_ability/apify-pncp-actor) |
+| **Brazil CNPJ, FIPE & Banks** | Consulta de CNPJ/QSA (BrasilAPI), tabela FIPE e bancos/PIX | [Apify Store](https://apify.com/interconnected_ability/apify-brazil-cnpj-fipe-actor) |
+| **Brazil BCB Macro & FX** | Selic, IPCA, CDI e PTAX direto do Banco Central | [Apify Store](https://apify.com/interconnected_ability/apify-brazil-bcb-macro-actor) |
+| **Brazil IBGE & Feriados** | Estados, 5.570 municípios e feriados nacionais | [Apify Store](https://apify.com/interconnected_ability/apify-brazil-ibge-holidays-actor) |
+| **Solana Telemetry & Metrics** | TPS, epoch, slot e validadores da rede Solana | [Apify Store](https://apify.com/interconnected_ability/apify-solana-telemetry-actor) |
+| **DeFi Yields & Solana APY** | Pools e APY de stablecoins/Solana via DefiLlama | [Apify Store](https://apify.com/interconnected_ability/apify-defi-yields-solana-actor) |
+| **Crypto TVL & Fear/Greed** | Ranking de TVL de blockchains + Índice Fear & Greed | [Apify Store](https://apify.com/interconnected_ability/apify-crypto-market-tvl-sentiment-actor) |
+| **Tech & AI Trends Scraper** | Tendências diárias de IA e dev (Hacker News + Dev.to) | [Apify Store](https://apify.com/interconnected_ability/apify-tech-ai-trends-scraper) |
+| **Remote Tech Jobs Scraper** | Agregador de vagas remotas globais (Remotive & Arbeitnow) | [Apify Store](https://apify.com/interconnected_ability/apify-remote-tech-jobs-actor) |
+| **Brazil Data & Automation CLI Starter Kit** | 3 CLIs Python sem dependências (CNPJ, BCB Macro e IBGE) | [Gumroad ($0+ PWYW)](https://tassiosalesdev.gumroad.com/l/brazil-data-automation-starter) |
 
 <br>
 
