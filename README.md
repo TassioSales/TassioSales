@@ -11,9 +11,10 @@
   <a href="https://www.linkedin.com/in/tassio-sales-141826386/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>
   <a href="mailto:tassiolucian.ljs@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="E-mail" /></a>
   <a href="https://drive.google.com/file/d/1JOJjjO7Ljk6V0f5MXuPBSX4qeMnIipHB/view?usp=sharing"><img src="https://img.shields.io/badge/Curr%C3%ADculo-0d1117?style=for-the-badge&logo=googledrive&logoColor=30e0ff" height="28" alt="Currículo" /></a>
-  <a href="https://github.com/TassioSales/portfolio"><img src="https://img.shields.io/badge/Portf%C3%B3lio-30e0ff?style=for-the-badge&logo=githubpages&logoColor=0d1117" height="28" alt="Portfólio" /></a>
+  <a href="https://tassiosales.github.io/portfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio_Interativo-c9a45c?style=for-the-badge&logo=githubpages&logoColor=0a0908" height="28" alt="Portfólio Interativo" /></a>
   <a href="https://apify.com/interconnected_ability"><img src="https://img.shields.io/badge/Apify_Store-97D700?style=for-the-badge&logo=apify&logoColor=0d1117" height="28" alt="Apify Store" /></a>
   <a href="https://rapidapi.com/TassioSales-L3Mb6RmjY/api/brazil-data-hub"><img src="https://img.shields.io/badge/RapidAPI_Hub-0055DA?style=for-the-badge&logo=rapidapi&logoColor=white" height="28" alt="RapidAPI Hub" /></a>
+  <a href="https://www.agensi.io/creators/tassio-lucian"><img src="https://img.shields.io/badge/Agensi.io_AI_Skills-6366F1?style=for-the-badge&logo=openai&logoColor=white" height="28" alt="Agensi.io AI Skills" /></a>
   <a href="https://tassiosalesdev.gumroad.com"><img src="https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=0d1117" height="28" alt="Gumroad" /></a>
   <a href="https://github.com/TassioSales"><img src="https://komarev.com/ghpvc/?username=TassioSales&style=for-the-badge&color=blue&label=visitas" height="28" alt="Contador de visitas do perfil" /></a>
 </p>
@@ -69,7 +70,10 @@ Publico extratores e APIs prontos para produção em Python na [**Apify Store (`
 | **Crypto TVL & Fear/Greed** | Ranking de TVL de blockchains + Índice Fear & Greed | [Apify Store](https://apify.com/interconnected_ability/apify-crypto-market-tvl-sentiment-actor) |
 | **Tech & AI Trends Scraper** | Tendências diárias de IA e dev (Hacker News + Dev.to) | [Apify Store](https://apify.com/interconnected_ability/apify-tech-ai-trends-scraper) |
 | **Remote Tech Jobs Scraper** | Agregador de vagas remotas globais (Remotive & Arbeitnow) | [Apify Store](https://apify.com/interconnected_ability/apify-remote-tech-jobs-actor) |
-| **Brazil Data & Automation CLI Starter Kit** | 3 CLIs Python sem dependências (CNPJ, BCB Macro e IBGE) | [Gumroad ($0+ PWYW)](https://tassiosalesdev.gumroad.com/l/brazil-data-automation-starter) |
+| **Brazil Data & PNCP FastAPI Pro Toolkit** | Kit comercial FastAPI + OpenAPI + Pytest (CNPJ, BCB, IBGE, FIPE, PNCP) | [Gumroad ($9)](https://tassiosalesdev.gumroad.com/l/fkgty) |
+| **Crypto & DeFi FastAPI Pro Toolkit** | Kit comercial FastAPI (Fear & Greed, DeFiLlama TVL, Stablecoin Yields, Solana TPS) | [Gumroad ($9)](https://tassiosalesdev.gumroad.com/l/fdscjf) |
+| **Domain, DNS & SSL Security Audit Toolkit** | Kit comercial FastAPI (Cloudflare DoH, SPF/DMARC, RDAP, TLS/SSL, Security Grade) | [Gumroad ($7)](https://tassiosalesdev.gumroad.com/l/tlxyvk) |
+| **7 AI Agent Skills (Agensi.io)** | Skills pagas para agentes autônomos (Tech Trends, Remote Jobs, PNCP, Solana, DeFi, DNS, Brazil Data) | [Agensi.io](https://www.agensi.io/creators/tassio-lucian) |
 
 <br>
 
