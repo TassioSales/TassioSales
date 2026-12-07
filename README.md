@@ -13,6 +13,7 @@
   <a href="https://drive.google.com/file/d/1JOJjjO7Ljk6V0f5MXuPBSX4qeMnIipHB/view?usp=sharing"><img src="https://img.shields.io/badge/Curr%C3%ADculo-0d1117?style=for-the-badge&logo=googledrive&logoColor=30e0ff" height="28" alt="Currículo" /></a>
   <a href="https://github.com/TassioSales/portfolio"><img src="https://img.shields.io/badge/Portf%C3%B3lio-30e0ff?style=for-the-badge&logo=githubpages&logoColor=0d1117" height="28" alt="Portfólio" /></a>
   <a href="https://apify.com/interconnected_ability"><img src="https://img.shields.io/badge/Apify_Store-97D700?style=for-the-badge&logo=apify&logoColor=0d1117" height="28" alt="Apify Store" /></a>
+  <a href="https://rapidapi.com/TassioSales-L3Mb6RmjY/api/brazil-data-hub"><img src="https://img.shields.io/badge/RapidAPI_Hub-0055DA?style=for-the-badge&logo=rapidapi&logoColor=white" height="28" alt="RapidAPI Hub" /></a>
   <a href="https://tassiosalesdev.gumroad.com"><img src="https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=0d1117" height="28" alt="Gumroad" /></a>
   <a href="https://github.com/TassioSales"><img src="https://komarev.com/ghpvc/?username=TassioSales&style=for-the-badge&color=blue&label=visitas" height="28" alt="Contador de visitas do perfil" /></a>
 </p>
@@ -52,12 +53,13 @@ Na prática? **Eu ensino máquinas a fazer o trabalho chato.** Sou o cara que me
 
 <br>
 
-## 🤖 APIs & Robôs na Apify Store (9 Públicos) + Kits Gumroad
+## 🤖 APIs & Robôs na Apify Store (9 Públicos) + RapidAPI Hub + Kits Gumroad
 
-Publico extratores e APIs prontos para produção em Python na [**Apify Store (`interconnected_ability`)**](https://apify.com/interconnected_ability) e utilitários CLI no [**Gumroad (`tassiosalesdev`)**](https://tassiosalesdev.gumroad.com):
+Publico extratores e APIs prontos para produção em Python na [**Apify Store (`interconnected_ability`)**](https://apify.com/interconnected_ability), no [**RapidAPI Hub (`Brazil Data Hub`)**](https://rapidapi.com/TassioSales-L3Mb6RmjY/api/brazil-data-hub) e utilitários CLI no [**Gumroad (`tassiosalesdev`)**](https://tassiosalesdev.gumroad.com):
 
 | Produto / Actor | O que entrega | Link Direto |
 | :--- | :--- | :--- |
+| **Brazil Data Hub API** | API REST unificada (CNPJ/QSA, BCB Selic/PTAX, FIPE, Bancos, IBGE, Feriados & PNCP) | [RapidAPI Hub](https://rapidapi.com/TassioSales-L3Mb6RmjY/api/brazil-data-hub) · [Live API](https://brazil-data-hub-api.vercel.app/docs) |
 | **Brazil PNCP Public Tenders** | Licitações e editais do Portal Nacional de Contratações Públicas | [Apify Store](https://apify.com/interconnected_ability/apify-pncp-actor) |
 | **Brazil CNPJ, FIPE & Banks** | Consulta de CNPJ/QSA (BrasilAPI), tabela FIPE e bancos/PIX | [Apify Store](https://apify.com/interconnected_ability/apify-brazil-cnpj-fipe-actor) |
 | **Brazil BCB Macro & FX** | Selic, IPCA, CDI e PTAX direto do Banco Central | [Apify Store](https://apify.com/interconnected_ability/apify-brazil-bcb-macro-actor) |
