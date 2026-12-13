@@ -482,7 +482,7 @@ Seis trabalhos que carregam evidência verificável, não só descrição.
 <table>
   <tr>
     <td width="210" valign="top">
-      <b>Tecnólogo em Big Data e Inteligência Analítica (EAD)</b><br>
+      <b>Tecnólogo em Big Data e Inteligência Analítica (EAD, concluído)</b><br>
       <sub>📅 Mar/2023 – Dez/2025<br>📍 IESB, Brasília</sub>
     </td>
     <td valign="top">
@@ -495,7 +495,7 @@ Seis trabalhos que carregam evidência verificável, não só descrição.
   </tr>
   <tr>
     <td valign="top">
-      <b>Bacharelado em Ciência de Dados e Inteligência Artificial</b><br>
+      <b>Bacharelado em Ciência de Dados e Inteligência Artificial (não concluído)</b><br>
       <sub>📅 Ago/2019 – Dez/2023<br>📍 IESB, Brasília</sub>
     </td>
     <td valign="top">
