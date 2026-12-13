@@ -21,7 +21,7 @@
 
 <br>
 
-## 👋 Sobre mim<br><br>**Analista de Dados Pleno | Python, SQL, Power BI, SAS**<br><br>  📍 Brasília/DF — aberto a trabalho remoto e a presencial/híbrido em Brasília.
+<div align="center"><h1>Tássio Sales</h1><h3>Analista de Dados Pleno</h3><p><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"> <img src="https://img.shields.io/badge/SAS-0766D1?style=for-the-badge&logo=sas&logoColor=white" alt="SAS"></p><p><a href="https://tassiosales.github.io/portfolio/">🌐 Portfólio</a> · <a href="https://www.linkedin.com/in/tassio-sales-141826386/">💼 LinkedIn</a></p></div><hr><h2>👋 Sobre</h2><br><br><strong>Analista de Dados Pleno | Python, SQL, Power BI, SAS</strong><br><br>  📍 Brasília/DF — aberto a trabalho remoto e a presencial/híbrido em Brasília.
 
 Na prática? **Eu ensino máquinas a fazer o trabalho chato.** Sou o cara que mergulha em processos manuais e dados complexos para encontrar a oportunidade perfeita de automatizar tudo com **Python**. Tenho uma base sólida em **Ciência de Dados**, mas meu verdadeiro foco é construir soluções que economizam tempo e entregam inteligência de forma rápida. Adoro a teoria, mas me realizo mesmo quando vejo um script meu rodando e resolvendo um problema real.
 
@@ -188,7 +188,7 @@ Contribuições ativas no núcleo de ferramentas globais de segurança defensiva
 
 <br>
 
-## 🚀 Produto, dados e automação
+## 🚀 Projetos — Produto, dados e automação
 
 O repositório [**MeuPortfolio**](https://github.com/TassioSales/MeuPortfolio) reúne **25 projetos** que resolvem um problema específico de ponta a ponta, da coleta do dado à tela que alguém usa, mais as minhas contribuições em código aberto. Três deles estão no ar.
 
@@ -327,7 +327,7 @@ Seis trabalhos que carregam evidência verificável, não só descrição.
 
 <br>
 
-## ⚙️ Linguagens e ferramentas
+## ⚙️ Stack — Linguagens e ferramentas
 
 <table>
   <tr>
