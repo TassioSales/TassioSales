@@ -403,7 +403,7 @@ Seis trabalhos que carregam evidência verificável, não só descrição.
   <tr>
     <td width="210" valign="top">
       <b>Bio Mundo</b><br>
-      <sub>ASM Master Franqueadora<br>📅 Nov/2025 – Atual<br>📍 Brasília, DF</sub>
+      <sub>ASM Master Franqueadora<br>📅 Nov/2025 – Out/2026<br>📍 Brasília, DF</sub>
     </td>
     <td valign="top">
       <i>Analista de TI</i>
