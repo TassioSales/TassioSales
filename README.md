@@ -21,7 +21,7 @@
 
 <br>
 
-## 👋 Sobre mim
+## 👋 Sobre mim<br><br>**Analista de Dados Pleno | Python, SQL, Power BI, SAS**<br><br>  📍 Brasília/DF — aberto a trabalho remoto e a presencial/híbrido em Brasília.
 
 Na prática? **Eu ensino máquinas a fazer o trabalho chato.** Sou o cara que mergulha em processos manuais e dados complexos para encontrar a oportunidade perfeita de automatizar tudo com **Python**. Tenho uma base sólida em **Ciência de Dados**, mas meu verdadeiro foco é construir soluções que economizam tempo e entregam inteligência de forma rápida. Adoro a teoria, mas me realizo mesmo quando vejo um script meu rodando e resolvendo um problema real.
 
@@ -39,7 +39,7 @@ Na prática? **Eu ensino máquinas a fazer o trabalho chato.** Sou o cara que me
   <tr>
     <td width="50%" valign="top">
       <h4>🎓 Minha base</h4>
-      Formado em Big Data e Inteligência Analítica e em Ciência de Dados e IA pelo IESB. A formação acadêmica me deu o método; a vivência em produção e o código aberto me ensinaram a projetar para resistir a falhas.
+      Tecnólogo em Big Data e Inteligência Analítica concluído (IESB); bacharelado em Ciência de Dados e IA não concluído. A formação acadêmica me deu o método; a vivência em produção e o código aberto me ensinaram a projetar para resistir a falhas.
     </td>
     <td width="50%" valign="top">
       <h4>🛠️ O que ando estudando & construindo</h4>
