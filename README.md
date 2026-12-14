@@ -214,12 +214,13 @@ Atuo desde **2019** com **análise de dados, Business Intelligence, integração
 | :--- | :--- | :--- |
 | **Brazil Data Hub API** | API REST unificada (CNPJ/QSA, BCB Selic/PTAX/IPCA, FIPE, Bancos, IBGE, Feriados & PNCP) | [RapidAPI Hub](https://rapidapi.com/TassioSales-L3Mb6RmjY/api/brazil-data-hub) · [Swagger `/docs`](https://brazil-data-hub-api.vercel.app/docs) · [Código](https://github.com/TassioSales/brazil-data-hub-api) |
 | **Crypto & DeFi Hub API** | Sentimento de mercado, TVL por rede (DeFiLlama), pools de stablecoins e telemetria RPC | [RapidAPI Hub](https://rapidapi.com/TassioSales-L3Mb6RmjY/api/crypto-defi-hub-api) · [Swagger `/docs`](https://crypto-defi-hub-api.vercel.app/docs) · [Código](https://github.com/TassioSales/crypto-defi-hub-api) |
-| **Domain, DNS & SSL Intel API** | Auditoria DNS via Cloudflare DoH (SPF/DMARC), RDAP WHOIS, validade TLS e cabeçalhos HTTP | [Swagger `/docs`](https://domain-dns-intel-api.vercel.app/docs) · [Código](https://github.com/TassioSales/domain-dns-intel-api) |
+| **Domain, DNS & SSL Intel API** | Auditoria DNS via Cloudflare DoH (SPF/DMARC), RDAP WHOIS, validade TLS e cabeçalhos HTTP | [RapidAPI Hub](https://rapidapi.com/TassioSales-L3Mb6RmjY/api/domain-dns-ssl-intel-api) · [Swagger `/docs`](https://domain-dns-intel-api.vercel.app/docs) · [Código](https://github.com/TassioSales/domain-dns-intel-api) |
 | **Brazil PNCP Public Tenders** | Coleta estruturada de licitações e editais do Portal Nacional de Contratações Públicas | [Apify Store](https://apify.com/interconnected_ability/apify-pncp-actor) · [Código](https://github.com/TassioSales/apify-pncp-actor) |
 | **Brazil CNPJ, FIPE & Banks** | Enriquecimento de CNPJ/QSA (BrasilAPI), tabela FIPE e diretório de bancos/PIX | [Apify Store](https://apify.com/interconnected_ability/apify-brazil-cnpj-fipe-actor) · [Código](https://github.com/TassioSales/apify-brazil-cnpj-fipe-actor) |
 | **Brazil BCB Macro & FX** | Séries SELIC, IPCA, CDI e PTAX direto do Banco Central do Brasil | [Apify Store](https://apify.com/interconnected_ability/apify-brazil-bcb-macro-actor) · [Código](https://github.com/TassioSales/apify-brazil-bcb-macro-actor) |
 | **Brazil IBGE & Feriados** | 27 UFs, 5.570 municípios do IBGE e calendário nacional de feriados | [Apify Store](https://apify.com/interconnected_ability/apify-brazil-ibge-holidays-actor) · [Código](https://github.com/TassioSales/apify-brazil-ibge-holidays-actor) |
 | **Perfil Completo na Apify Store** | Todos os 10 extratores Python/Docker publicados (`interconnected_ability`) | [Ver na Apify Store](https://apify.com/interconnected_ability) |
+| **Skills de IA na Agensi.io** | Skills técnicas autocontidas em Python (Dados BR, DeFi/Solana, DNS/SSL, SQL & SEO) | [Ver Perfil na Agensi.io](https://www.agensi.io/creators/tassio-lucian) |
 
 </details>
 
