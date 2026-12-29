@@ -75,6 +75,16 @@ Atuo desde **2019** com **análise de dados, Business Intelligence, integração
 
 ---
 
+## 🚀 Novos Projetos Open Source (Reforma Tributária, Governança SQL, Power BI & SAS)
+
+| Projeto | Problema & Solução Técnica | Resultado Verificável | Stack |
+| :--- | :--- | :--- | :--- |
+| **[Nota Fiscal & Cupom RTC Hub](https://github.com/TassioSales/nota-fiscal-rtc-hub)** | Emissão de **NFS-e** (Padrão Nacional) e **PDV Cupom NFC-e** adaptada à Reforma Tributária (CBS/IBS/IS 2026–2033), contingência offline, webhooks HMAC, página completa de Análises/BI e suporte SQLite + PostgreSQL. | Sistema full-stack (FastAPI + React/TS) validado ponta a ponta com testes automatizados, PostgreSQL e E2E no GitHub Actions. | Python FastAPI PostgreSQL React TypeScript Docker |
+| **[SQL Data Guard](https://github.com/TassioSales/sql-data-guard)** | Falhas silenciosas de qualidade em pipelines analíticos → motor declarativo em YAML/SQL sobre DuckDB para validar contratos, nulidade, unicidade e freshness em CI/CD. | CLI instalável com relatórios JSON/Markdown e suíte Pytest com cobertura automatizada em CI. | Python DuckDB SQL YAML Pytest |
+| **[PBIP Model Auditor](https://github.com/TassioSales/pbip-model-auditor)** | Dívida técnica invisível em modelos Power BI → auditor estático de projetos **PBIP/TMDL** que detecta anti-patterns DAX, relacionamentos bidirecionais e regras de performance. | Diagnóstico automatizado em CLI/CI pronto para gates de Pull Request em projetos Power BI. | Python Power BI TMDL DAX Pytest |
+| **[SAS to DuckDB](https://github.com/TassioSales/sas-to-duckdb)** | Custo e dependência de rotinas legadas em SAS → transpilador de scripts PROC SQL e DATA STEP para SQL/DuckDB com relatório de paridade e validação automatizada. | Conversão determinística de fluxos SAS para DuckDB coberta por suíte automatizada no GitHub Actions. | Python SAS DuckDB SQL Pytest |
+---
+
 ## 💼 Experiência Profissional (2019 – 2026)
 
 <table>
